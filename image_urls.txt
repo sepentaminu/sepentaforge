@@ -1,0 +1,6 @@
+index.html:src="https://cdn.tailwindcss.com?plugins=forms,container-queries"
+index.html:src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNNIkEb0YetIW3vdXWzVOHwkuLTrDydqdYz5V8Los6fyrjYL4APsKLTtSrM8GkJ82BPDna23cgDGdUgrdgjEpV4nvbXEmwuV2SAqIFr-kN_OjxoZMUT0mU8VtjKVql2znUc0MgmnW0dRKHdIy1IT_gmBE3nvaIwf_HJCCZaTlf0nZfuVNcXYNV7-lUg7MtiB_fFKKNKo1_hqd3s_pWarYjKLo1Ke-OYauej6KTuNLB6FUULpwETJCPewUoC8YTaGorPL7xSjoxxRc"
+home.html:src="https://cdn.tailwindcss.com?plugins=forms,container-queries"
+roadmap.html:src="https://cdn.tailwindcss.com?plugins=forms,container-queries"
+gallery.html:src="https://cdn.tailwindcss.com?plugins=forms,container-queries"
+story.html:src="https://cdn.tailwindcss.com?plugins=forms,container-queries"

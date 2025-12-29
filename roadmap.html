@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html class="dark" dir="ltr" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ashes of Solas - Development Plan</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Noto+Sans+Arabic:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+            extend: {
+                colors: {
+                    "primary": "#cf1736",
+                    "background-light": "#f8f6f6",
+                    "background-dark": "#211114",
+                    "surface-dark": "#2d1b1e",
+                    "surface-light": "#ffffff",
+                    "text-muted": "#b89da2",
+                },
+                fontFamily: {
+                    "display": ["Space Grotesk", "Noto Sans Arabic", "sans-serif"],
+                    "body": ["Space Grotesk", "Noto Sans Arabic", "sans-serif"],
+                },
+                borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "full": "9999px"},
+                backgroundImage: {
+                    'ash-pattern': "linear-gradient(to bottom, rgba(33, 17, 20, 0.9), rgba(33, 17, 20, 1)), url('https://images.unsplash.com/photo-1605806616949-1e87b487bc2a?q=80&w=2574&auto=format&fit=crop')",
+                }
+            },
+            },
+        }
+    </script>
+<style>::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #211114;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cf1736;
+            border-radius: 3px;
+        }details > summary {
+            list-style: none;
+        }
+        details > summary::-webkit-details-marker {
+            display: none;
+        }
+        .text-glow {
+            text-shadow: 0 0 20px rgba(207, 23, 54, 0.3);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white font-body selection:bg-primary selection:text-white">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden pb-24">
+<div class="absolute top-0 left-0 w-full h-64 bg-ash-pattern bg-cover bg-center opacity-40 z-0" data-alt="Dark abstract smoke and ash particles texture"></div>
+<div class="absolute top-0 left-0 w-full h-32 bg-gradient-to-b from-background-dark via-background-dark/80 to-transparent z-0"></div>
+<header class="relative z-10 flex items-center p-4 pt-12 pb-4 justify-between sticky top-0 bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-primary/10 transition-all duration-300">
+<a href="home.html" class="text-white flex size-10 shrink-0 items-center justify-center rounded-full active:bg-white/10 transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-[28px]">arrow_back</span>
+</a>
+<h1 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-normal font-display text-center flex-1 pr-10 text-glow">
+            Plans &amp; Development: Ashes of Solas
+        </h1>
+</header>
+<section class="relative z-10 px-4 pt-6 pb-2">
+<div class="flex items-start gap-3 mb-2">
+<span class="material-symbols-outlined text-primary text-3xl mt-1">map</span>
+<div>
+<h2 class="text-slate-900 dark:text-white text-[28px] font-bold leading-tight font-display tracking-tight">
+                    Strategy &amp; Roadmap
+                </h2>
+<p class="text-slate-600 dark:text-text-muted text-base font-normal leading-relaxed pt-2">
+                    The development path of Ashes of Solas: from fundraising to conquering the dark fantasy market.
+                </p>
+</div>
+</div>
+</section>
+<div class="h-px w-full bg-gradient-to-r from-transparent via-primary/30 to-transparent my-4"></div>
+<section class="relative z-10 flex flex-col px-4 gap-4">
+<h3 class="text-slate-800 dark:text-white text-lg font-bold leading-tight flex items-center gap-2 mb-1 font-display">
+<span class="w-1 h-5 bg-primary rounded-full"></span>
+            Monetization &amp; Release Model
+        </h3>
+<div class="flex flex-col gap-3">
+<details class="flex flex-col rounded-xl bg-white dark:bg-surface-dark border border-gray-200 dark:border-white/5 shadow-sm overflow-hidden group" open="">
+<summary class="flex cursor-pointer items-center justify-between gap-4 p-4 hover:bg-gray-50 dark:hover:bg-white/5 transition-colors select-none">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">monetization_on</span>
+<p class="text-slate-800 dark:text-white text-sm font-bold font-display">Revenue Streams</p>
+</div>
+<span class="material-symbols-outlined text-slate-400 group-open:rotate-180 transition-transform duration-300">expand_more</span>
+</summary>
+<div class="px-4 pb-4 pt-0">
+<ul class="flex flex-col gap-3 border-t border-gray-100 dark:border-white/10 pt-3">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[18px] mt-0.5">check_circle</span>
+<div>
+<p class="text-slate-800 dark:text-white text-sm font-medium">Free Demo (Prologue)</p>
+<p class="text-slate-500 dark:text-text-muted text-xs mt-0.5">Attracting audiences with a full story chapter to build a fanbase.</p>
+</div>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[18px] mt-0.5">check_circle</span>
+<div>
+<p class="text-slate-800 dark:text-white text-sm font-medium">Full Purchase (Premium)</p>
+<p class="text-slate-500 dark:text-text-muted text-xs mt-0.5">Full game sale without in-app purchases (No Pay-to-Win).</p>
+</div>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[18px] mt-0.5">check_circle</span>
+<div>
+<p class="text-slate-800 dark:text-white text-sm font-medium">Expansion Packs (DLC)</p>
+<p class="text-slate-500 dark:text-text-muted text-xs mt-0.5">Story expansion with two major DLCs in the first year after release.</p>
+</div>
+</li>
+</ul>
+</div>
+</details>
+<details class="flex flex-col rounded-xl bg-white dark:bg-surface-dark border border-gray-200 dark:border-white/5 shadow-sm overflow-hidden group">
+<summary class="flex cursor-pointer items-center justify-between gap-4 p-4 hover:bg-gray-50 dark:hover:bg-white/5 transition-colors select-none">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">rocket_launch</span>
+<p class="text-slate-800 dark:text-white text-sm font-bold font-display">Release Phases</p>
+</div>
+<span class="material-symbols-outlined text-slate-400 group-open:rotate-180 transition-transform duration-300">expand_more</span>
+</summary>
+<div class="px-4 pb-4 pt-0">
+<div class="border-t border-gray-100 dark:border-white/10 pt-3 space-y-3">
+<div class="flex justify-between text-sm">
+<span class="text-slate-500 dark:text-text-muted">Q3 2024</span>
+<span class="text-slate-800 dark:text-white font-medium">Limited Alpha Release</span>
+</div>
+<div class="flex justify-between text-sm">
+<span class="text-slate-500 dark:text-text-muted">Q1 2025</span>
+<span class="text-slate-800 dark:text-white font-medium">Public Demo (Steam Next Fest)</span>
+</div>
+<div class="flex justify-between text-sm">
+<span class="text-primary font-bold">Q4 2025</span>
+<span class="text-primary font-bold">Global Release v1.0</span>
+</div>
+</div>
+</div>
+</details>
+</div>
+</section>
+<div class="h-8"></div>
+<section class="relative z-10 flex flex-col px-4">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-slate-800 dark:text-white text-lg font-bold leading-tight flex items-center gap-2 font-display">
+<span class="w-1 h-5 bg-primary rounded-full"></span>
+                Investment Needs
+            </h3>
+<span class="text-xs font-medium px-2 py-1 rounded bg-primary/10 text-primary border border-primary/20">Target: $500k</span>
+</div>
+<div class="bg-white dark:bg-surface-dark rounded-xl p-5 border border-gray-200 dark:border-white/5 shadow-sm">
+<div class="mb-4">
+<div class="flex justify-between mb-1">
+<span class="text-sm font-medium text-slate-700 dark:text-gray-200">Art &amp; Animation</span>
+<span class="text-sm font-bold text-slate-900 dark:text-white">40%</span>
+</div>
+<div class="w-full bg-gray-200 dark:bg-black rounded-full h-2.5 overflow-hidden">
+<div class="bg-primary h-2.5 rounded-full" style="width: 40%"></div>
+</div>
+<p class="text-[11px] text-slate-500 dark:text-text-muted mt-1">Dark fantasy environment and character design</p>
+</div>
+<div class="mb-4">
+<div class="flex justify-between mb-1">
+<span class="text-sm font-medium text-slate-700 dark:text-gray-200">AI Development</span>
+<span class="text-sm font-bold text-slate-900 dark:text-white">30%</span>
+</div>
+<div class="w-full bg-gray-200 dark:bg-black rounded-full h-2.5 overflow-hidden">
+<div class="bg-primary h-2.5 rounded-full opacity-80" style="width: 30%"></div>
+</div>
+<p class="text-[11px] text-slate-500 dark:text-text-muted mt-1">Dynamic NPC systems and adaptive narrative</p>
+</div>
+<div class="mb-4">
+<div class="flex justify-between mb-1">
+<span class="text-sm font-medium text-slate-700 dark:text-gray-200">Marketing &amp; Community</span>
+<span class="text-sm font-bold text-slate-900 dark:text-white">20%</span>
+</div>
+<div class="w-full bg-gray-200 dark:bg-black rounded-full h-2.5 overflow-hidden">
+<div class="bg-primary h-2.5 rounded-full opacity-60" style="width: 20%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between mb-1">
+<span class="text-sm font-medium text-slate-700 dark:text-gray-200">QA Testing</span>
+<span class="text-sm font-bold text-slate-900 dark:text-white">10%</span>
+</div>
+<div class="w-full bg-gray-200 dark:bg-black rounded-full h-2.5 overflow-hidden">
+<div class="bg-primary h-2.5 rounded-full opacity-40" style="width: 10%"></div>
+</div>
+</div>
+</div>
+</section>
+<div class="h-8"></div>
+<section class="relative z-10 px-4">
+<h3 class="text-slate-800 dark:text-white text-lg font-bold leading-tight flex items-center gap-2 mb-4 font-display">
+<span class="w-1 h-5 bg-primary rounded-full"></span>
+            Target Audience
+        </h3>
+<div class="bg-gradient-to-br from-white to-gray-50 dark:from-surface-dark dark:to-[#1a0f11] rounded-xl p-5 border border-gray-200 dark:border-white/5 relative overflow-hidden">
+<span class="material-symbols-outlined absolute -bottom-4 -left-4 text-9xl text-gray-100 dark:text-white/5 select-none pointer-events-none transform rotate-12">groups</span>
+<p class="text-slate-600 dark:text-text-muted text-sm mb-4 relative z-10 leading-relaxed">
+                Our focus is on hardcore players seeking deep narrative and mechanical challenges.
+            </p>
+<div class="flex flex-wrap gap-2 relative z-10">
+<span class="px-3 py-1.5 rounded-md text-xs font-semibold bg-primary text-white shadow-lg shadow-primary/25 border border-primary">
+                    RPG Lovers
+                </span>
+<span class="px-3 py-1.5 rounded-md text-xs font-medium bg-white dark:bg-white/10 text-slate-800 dark:text-gray-200 border border-gray-200 dark:border-white/10">
+                    Dark Souls
+                </span>
+<span class="px-3 py-1.5 rounded-md text-xs font-medium bg-white dark:bg-white/10 text-slate-800 dark:text-gray-200 border border-gray-200 dark:border-white/10">
+                    Elden Ring
+                </span>
+<span class="px-3 py-1.5 rounded-md text-xs font-medium bg-white dark:bg-white/10 text-slate-800 dark:text-gray-200 border border-gray-200 dark:border-white/10">
+                    Disco Elysium
+                </span>
+<span class="px-3 py-1.5 rounded-md text-xs font-medium bg-white dark:bg-white/10 text-slate-800 dark:text-gray-200 border border-gray-200 dark:border-white/10">
+                    Interactive Narrative
+                </span>
+<span class="px-3 py-1.5 rounded-md text-xs font-medium bg-white dark:bg-white/10 text-slate-800 dark:text-gray-200 border border-gray-200 dark:border-white/10">
+                    Atmospheric
+                </span>
+</div>
+</div>
+</section>
+<div class="h-8"></div>
+<section class="relative z-10 px-4 mb-8">
+<div class="rounded-xl border border-primary/30 bg-gradient-to-r from-surface-dark to-[#211114] p-5 relative overflow-hidden">
+<div class="absolute inset-0 bg-primary/5"></div>
+<div class="relative z-10">
+<h4 class="text-white text-base font-bold mb-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">flag</span>
+                    Conclusion
+                </h4>
+<p class="text-sm text-gray-300 leading-relaxed text-justify pl-2">
+<span class="text-primary font-bold">Ashes of Solas</span> fills a gap in the indie market by combining Soulslike mechanics with AI-driven narrative, delivering a unique experience for horror and fantasy fans.
+                </p>
+</div>
+</div>
+</section>
+<div class="fixed bottom-0 left-0 w-full p-4 bg-background-light/80 dark:bg-background-dark/95 backdrop-blur-md border-t border-gray-200 dark:border-white/10 z-50">
+<button class="w-full bg-primary hover:bg-red-700 text-white font-bold py-3.5 px-4 rounded-xl shadow-lg shadow-primary/20 flex items-center justify-center gap-2 transition-all active:scale-[0.98]">
+<span class="material-symbols-outlined text-[20px]">download</span>
+            Download Pitch Deck
+        </button>
+</div>
+</div>
+
+</body></html>
